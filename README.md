@@ -10,26 +10,7 @@ Học viện Công nghệ Bưu chính Viễn thông - Phân viện Thành phố 
 
 Triển khai ba tiến trình KDC, client và server tài nguyên qua socket. Thực hiện cấp vé theo Needham–Schroeder, mã hóa dữ liệu RPC bằng AES-CBC với khóa phiên, kiểm tra HMAC-SHA256 và từ chối gói tin lặp bằng nonce. Ghi lại quá trình xác thực và kết quả gọi RPC.
 
-[Mã nguồn](Lab09/code/) · [Nhật ký chạy](Lab09/console_trace.txt) · [Bài tập và lời giải](B%C3%A0i%20T%E1%BA%ADp.docx) · [Báo cáo thiết kế](B%C3%A1o%20C%C3%A1o.docx)
-
-<details>
-<summary>Đề bài gốc và tiêu chí chấm · Nhóm 2, dòng 8 trong bảng giao bài</summary>
-
-**Secure RPC & KDC Authentication Proxy Simulator**<br>
-Python, Java, or Go (Sockets + Crypto)
-
-3 socket processes (KDC Daemon, Client, Secure Server) using Needham-Schroeder tickets, AES-CBC, HMAC-SHA256, and Nonces.
-
-3-process simulator code, encrypted/authenticated RPC trace log, security report.
-
-- KDC Handshake & Ticket Generation (35%): Implements Needham-Schroeder ticket granting sequence and session key K_AB.
-- AES Encryption & HMAC Channel Security (30%): Encrypts RPC payloads with AES-CBC and attaches HMAC-SHA256 integrity tags.
-- Nonce Replay Mitigation (25%): Enforces nonce verification to detect and reject replayed RPC packets.
-- Documentation & Code Structure (10%): Clean modular cryptographic code and security design report.
-
-</details>
-
-Nội dung thực hành theo tài liệu Lecture 09, trang 45–46 của tệp PDF.
+[Mã nguồn](Lab09/code/) · [Nhật ký chạy](Lab09/console_trace.txt) · [Bài tập và lời giải](B%C3%A0i%20T%E1%BA%ADp.pdf) · [Báo cáo thiết kế](B%C3%A1o%20C%C3%A1o.pdf)
 
 ## Cài đặt và chạy
 
