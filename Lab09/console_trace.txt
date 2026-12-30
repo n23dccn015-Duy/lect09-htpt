@@ -1,0 +1,19 @@
+[KDC] Listening on 127.0.0.1:28091
+[SERVER] Listening on 127.0.0.1:28092
+
+=== LECTURE 09 - SECURE RPC & KDC DEMO ===
+[CLIENT] Requesting session key for Bob from KDC (R_A=46977)
+[KDC] Ticket_Bob generated; session key K_AB created
+[CLIENT] KDC response decrypted; R_A matches; forwarding Ticket_Bob
+[SERVER] Ticket_Bob decrypted; sending challenge R_B
+[SERVER] Nonce challenge verified; client authenticated
+[CLIENT] Server challenge completed; secure session established
+[CLIENT] Sending encrypted WRITE('Balance',500) + HMAC + nonce
+[SERVER] HMAC verified; AES-CBC decrypted; RPC WRITE executed
+[CLIENT] WRITE response: {'balance': 500, 'status': 'OK'}
+[CLIENT] Re-sending the SAME encrypted RPC packet (replay simulation)
+[SERVER] REPLAY DETECTED: duplicate RPC nonce rejected
+[CLIENT] Replay result: {'ok': False, 'error': 'REPLAY_DETECTED'}
+[SERVER] HMAC verified; AES-CBC decrypted; RPC READ executed
+[CLIENT] New READ (fresh nonce) -> Balance=500
+[SYSTEM] Demo completed successfully

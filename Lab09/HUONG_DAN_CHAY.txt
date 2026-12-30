@@ -1,0 +1,11 @@
+LAB 09 — SECURE RPC VÀ KDC
+
+Nhấp đúp run.bat trong thư mục Lab09. Cần Python 3.10 trở lên.
+Nếu thiếu cryptography, chương trình sẽ dùng pip để cài trong lần chạy đầu.
+
+Trong cửa sổ CMD, quan sát KDC cấp vé cho Alice, Bob xác minh thử thách
+và thực hiện WRITE với Balance = 500. Khi nhận lại gói tin cũ, Bob trả
+REPLAY_DETECTED. Lần READ tiếp theo dùng nonce mới và trả về 500.
+
+Kết quả hiện trong CMD. Nhấn phím bất kỳ để đóng cửa sổ sau khi chạy xong.
+Tệp console_trace.txt lưu một lần chạy mẫu để đối chiếu.
